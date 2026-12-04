@@ -1,2 +1,3 @@
 # playwright_saucedemo_tests
-Valid login, invalid login, add to cart, checkout
+Valid login, invalid login - Successfully Completed
+add to cart, checkout - in progress
